@@ -36,4 +36,4 @@ První dva jsou základ. Soubory pojmenujte přesně takhle, malými písmeny a 
 
 - **Přechody.** Když se postava v každém klipu trochu posune, je vidět střih. Pomáhá stejný první i poslední snímek a menší okno na stránce.
 - **Pusa.** Rty nejsou sladěné s hlasem, postava jen mluví, dokud zní řeč. Proto mějte pod obrazem titulky, pomůžou i lidem, kteří odezírají.
-- **Kvóty a cena.** Videa se počítají do limitu vašeho předplatného nebo kreditu. Klip na výraz stačí krátký.
+- **Kvóty a cena.** Prvních šest klipů pro Boženku nás stálo dohromady **96 Kč**. Vaše cena se může lišit podle generátoru a počtu pokusů. Videa se počítají do limitu vašeho předplatného nebo kreditu. Klip na výraz stačí krátký.
