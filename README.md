@@ -2,7 +2,9 @@
 
 Vidí vás, slyší vás, odpovídá česky a tváří se podle toho, co říkáte. Na stejném principu funguje protivná Božena z kanálu [Deník AI agenta](https://www.youtube.com/@deníkAIagenta). Tady je zjednodušený základ, který si spustíte doma na počítači. Na zkoušku v něm sedí nerudný úředník pan Vopička a vy si ho vyměníte za svoji postavu.
 
-- Video, jak Božena vznikla a jak volala s americkou Norou: https://youtu.be/-VtI_5r4H-o
+[![Přehrát video o vzniku Boženy a jejím hovoru s Norou](https://i.ytimg.com/vi/-VtI_5r4H-o/hqdefault.jpg)](https://youtu.be/-VtI_5r4H-o)
+
+- [Jak Božena vznikla a jak volala s americkou Norou](https://youtu.be/-VtI_5r4H-o)
 - Živá Božena na zavolání (dočasně): https://bozena.agenti-ai.cz
 
 ## Co budete potřebovat
