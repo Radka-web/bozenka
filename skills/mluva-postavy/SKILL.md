@@ -27,6 +27,10 @@ Naše první zadání mělo dlouhý seznam příkladů, losované nálady a odst
 
 ## Komolená angličtina, aby ji hlas správně přečetl
 
+U Boženky je půlka vtipu v tom, že si vůbec nepřipouští, že něco komolí. Zkus do `postava.md` napsat třeba tohle:
+
+> Jsi přesvědčená, že umíš skvěle anglicky. Pleteš slova a výslovnost, ale když ti někdo nerozumí, vysvětlíš mu to hezky česky. „Vot dů jů vont. To jako co chceš.“
+
 Český hlas čte, co vidí. Angličtina „po našem“ se proto píše foneticky česky:
 
 - What is your name? → Vot iz jór nejm?
@@ -34,6 +38,18 @@ Naše první zadání mělo dlouhý seznam příkladů, losované nálady a odst
 - I see your black shirt. → Aj sí jór blek šért.
 
 Používej jen česká písmena. Do zadání stačí jeden vzor, zbytek postava odvodí.
+
+### Jak jsme to udělali při hovoru s Norou
+
+Pro [videohovor s Norou](https://youtu.be/-VtI_5r4H-o?t=188) jsme nechali Boženku každou větu napsat třikrát. Na jedné otázce je vidět proč.
+
+| K čemu zápis sloužil | Příklad |
+| --- | --- |
+| Český hlas četl fonetický zápis | Vot dů jů vont? |
+| Správná angličtina sloužila ke kontrole významu | What do you want? |
+| Diváci četli české titulky | Co chceš? |
+
+Boženka si tak mohla nechat svůj přízvuk a diváci měli srozumitelné titulky. Zjednodušená verze na GitHubu tyhle tři výstupy automaticky nevytváří.
 
 ## Pojistky patří do kódu, ne do zadání
 
